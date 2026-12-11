@@ -1,7 +1,8 @@
 # Mundo Aventura · Página web
+https://soyyaxel.github.io/repositorio-uno/
 
 Página web interactiva para Mundo Aventura, parque acuático en Torreón, Coahuila.
-Diseño: Angye Kaiser.
+Diseño: Axel Gonzalez
 
 ## Qué incluye
 - Versión para celular y para computadora (responsiva).
